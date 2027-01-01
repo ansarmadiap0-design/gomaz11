@@ -1,7 +1,7 @@
 {
   "data": {
     "schema": 1,
-    "revision": 1798796630021,
+    "revision": 1798840135893,
     "server": {
       "host": "80.242.59.112",
       "port": 3513
@@ -20,7 +20,16 @@
         "body": "Введи ник и нажми «Играть»"
       }
     ],
-    "updates": []
+    "updates": [
+      {
+        "kind": "launcher",
+        "version": "1.6.2",
+        "tag": "mint-1798840135898-27a2c568",
+        "name": "GOMAZING-MINT-Setup.exe",
+        "bytes": 150260835,
+        "sha256": "7f9fe88247a22b829e379f9a7f9cbeadd392e898a6d89f5d64e8e95491298daf"
+      }
+    ]
   },
-  "signature": "MLh42Tn0zQzudkWoYVnVjd15pHl4ijDVOeTyllkzYl3IABy9cRfnxjEZfXpTZURsjplRpKMaT3+pbOqCIatDAA=="
+  "signature": "8mcKcpJauPMuGPUfvjfCQfOHdQjI8lr3tIzSSiqYDjDI18JJbWi+w6gmDPsmIN5CJaZicsU4GRa3rbtopQgwCg=="
 }
