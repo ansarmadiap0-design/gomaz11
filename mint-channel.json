@@ -1,0 +1,26 @@
+{
+  "data": {
+    "schema": 1,
+    "revision": 1798796630021,
+    "server": {
+      "host": "80.242.59.112",
+      "port": 3513
+    },
+    "news": [
+      {
+        "title": "Переносы аккаунтов",
+        "body": "Переносы аккаунтов в УФСБ закрылись"
+      },
+      {
+        "title": "Зимний сезон GOMAZING MINT",
+        "body": "Новый дизайн лаунчера"
+      },
+      {
+        "title": "Подключение к MINT",
+        "body": "Введи ник и нажми «Играть»"
+      }
+    ],
+    "updates": []
+  },
+  "signature": "MLh42Tn0zQzudkWoYVnVjd15pHl4ijDVOeTyllkzYl3IABy9cRfnxjEZfXpTZURsjplRpKMaT3+pbOqCIatDAA=="
+}
